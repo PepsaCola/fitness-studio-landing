@@ -1,0 +1,182 @@
+@import "tailwindcss";
+
+/* ---------- Design tokens (matched to Wix Fitness Studio wh-1057) ---------- */
+@theme {
+  /* Contrast (WCAG AA) checked: ink on accent 5.0:1, ink on periwinkle 5.4:1,
+     muted on ink 8.6:1, ink-soft on cream 10.4:1, ink on lavender 10.6:1. */
+  --color-ink: #181818;
+  --color-frame: #5a5a59;
+  --color-surface: #232323;
+  --color-surface-2: #2e2e2e;
+  --color-line: #5a5a59;
+  --color-fg: #f5f4f1;
+  --color-muted: #b5b4b1;
+  --color-cream: #f5f4f1;
+  --color-ink-soft: #3a3a38;
+  --color-accent: #e95537;
+  --color-accent-hover: #d8472a;
+  --color-periwinkle: #817ff5;
+  --color-periwinkle-hover: #6e6ce8;
+  --color-lavender: #bac2ff;
+  --color-hero-from: #090814;
+  --color-hero-to: #161028;
+  --color-danger: #ff9b87;
+  --color-danger-dark: #b42318;
+
+  --color-tone-coral: #e95537;
+  --color-tone-violet: #817ff5;
+  --color-tone-orange: #ff7a3d;
+  --color-tone-cyan: #3ad7ff;
+  --color-tone-rose: #ff5c8a;
+  --color-tone-steel: #8fa3b8;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --animate-hero-in: hero-in 850ms var(--ease-out-expo) both;
+  --animate-marquee: marquee 28s linear infinite;
+
+  @keyframes hero-in {
+    from {
+      opacity: 0;
+      transform: translateY(24px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @keyframes marquee {
+    to {
+      transform: translateX(-50%);
+    }
+  }
+}
+
+@theme inline {
+  --font-sans: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-unbounded), "Arial Black", ui-sans-serif, sans-serif;
+}
+
+/* ---------- Wix Studio viewport scaling factor (capped at 1920px) ---------- */
+:root {
+  --sf: min(100vw, 1920px);
+}
+
+/* ---------- Base ---------- */
+@layer base {
+  html {
+    color-scheme: dark;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-ink font-sans text-base text-fg antialiased;
+  }
+
+  /* Wide display type: let long words (German, Ukrainian) hyphenate instead of overflowing. */
+  h1,
+  h2,
+  h3 {
+    hyphens: auto;
+    overflow-wrap: break-word;
+  }
+
+  ::selection {
+    background: var(--color-accent);
+    color: var(--color-ink);
+  }
+
+  section[id],
+  [id="main"] {
+    scroll-margin-top: 4.5rem;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+}
+
+/* ---------- Components & Reveal on scroll ---------- */
+@layer components {
+  .reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition:
+      opacity 650ms var(--ease-out-expo),
+      transform 650ms var(--ease-out-expo);
+    transition-delay: var(--reveal-delay, 0ms);
+  }
+
+  .reveal.is-visible {
+    opacity: 1;
+    transform: none;
+  }
+
+  /* Exact Wix #5a5a59 outer frame: 1.5625vw (20px @ 1280, 22.5px @ 1440, 30px @ 1920). */
+  .wix-frame {
+    background-color: var(--color-frame);
+    padding: 0.75rem;
+  }
+
+  @media (min-width: 1024px) {
+    .wix-frame {
+      padding: calc(0.015625 * var(--sf));
+    }
+  }
+
+  .card-lift {
+    transition:
+      transform 280ms var(--ease-out-expo),
+      box-shadow 280ms var(--ease-out-expo);
+  }
+
+  .card-lift:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 32px -14px rgb(0 0 0 / 0.55);
+  }
+
+  .text-outline {
+    color: transparent;
+    -webkit-text-stroke: 1.5px var(--color-fg);
+  }
+
+  .bg-grid {
+    background-image:
+      linear-gradient(to right, rgb(255 255 255 / 0.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgb(255 255 255 / 0.05) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+}
+
+dialog::backdrop {
+  background: rgb(0 0 0 / 0.78);
+  backdrop-filter: blur(4px);
+}
+
+/* Motion is fully disabled for users who ask for it. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .reveal,
+  .card-lift:hover {
+    opacity: 1;
+    transform: none;
+  }
+}

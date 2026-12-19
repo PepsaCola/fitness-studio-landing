@@ -1,0 +1,229 @@
+{
+  "Meta": {
+    "title": "VOLTA Athletic Club: kraftvolles Gruppentraining in Berlin",
+    "description": "HIIT, Kraft, Boxen, Yoga, Cycling und Mobility mit zertifizierten Coaches. Finde dein Programm und buche ein kostenloses Probetraining. Konzept-/Demoprojekt."
+  },
+  "Common": {
+    "skipLink": "Zum Hauptinhalt springen",
+    "home": "{brand}, zurück nach oben",
+    "freeTrial": "Probetraining",
+    "menuOpen": "Menü öffnen",
+    "menuClose": "Menü schließen",
+    "newTab": "(öffnet in neuem Tab)"
+  },
+  "Nav": {
+    "label": "Hauptnavigation",
+    "home": "Start",
+    "about": "Über uns",
+    "classes": "Kurse",
+    "schedule": "Kursplan",
+    "trainers": "Coaches",
+    "pricing": "Tarife",
+    "quiz": "Quiz",
+    "contact": "Kontakt"
+  },
+  "Locale": {
+    "label": "Sprache",
+    "en": "English",
+    "de": "Deutsch",
+    "uk": "Українська"
+  },
+  "Hero": {
+    "eyebrow": "Athletic Club · Berlin Mitte",
+    "titleLine1": "Heute",
+    "titleLine2": "schwitzen,",
+    "titleLine3": "morgen glänzen.",
+    "subtitle": "Sechs Trainingsstile, zwölf Coaches und ein lauter, herzlicher Raum. Deine erste Stunde geht auf uns.",
+    "ctaPrimary": "Gratis Probetraining",
+    "ctaSecondary": "Zum Kursplan"
+  },
+  "About": {
+    "eyebrow": "Über den Club",
+    "titleLine1": "Gemacht für",
+    "titleLine2": "Leute, die",
+    "titleLine3": "dranbleiben",
+    "text1": "VOLTA begann in einer umgebauten Druckerei mit zwei Racks, einer Musikanlage und einer einfachen Idee: Hartes Training fühlt sich leichter an, wenn man es gemeinsam macht.",
+    "text2": "Heute bieten wir über vierzig betreute Kurse pro Woche, vom Cycling bei Sonnenaufgang bis zum Boxen am späten Abend. Jedes Level ist willkommen, jede Einheit wird an dich angepasst.",
+    "cta": "Kurse entdecken"
+  },
+  "Classes": {
+    "title": "Finde deinen Kurs",
+    "subtitle": "Sechs Formate, ein Ziel: stärker rausgehen, als du reingekommen bist.",
+    "perClass": "Einzelstunde",
+    "duration": "{count} Min.",
+    "intensity": "Intensität: {level} von 3",
+    "book": "Buchen",
+    "bookAria": "Kostenloses Probetraining für {name} buchen"
+  },
+  "Benefits": {
+    "title": "Mehr als ein Workout: die Stunde, die deinen ganzen Tag prägt",
+    "subtitle": "Das sagen unsere Mitglieder, warum sie immer wiederkommen."
+  },
+  "Schedule": {
+    "eyebrow": "Wochenplan",
+    "title": "Wähle deinen Slot",
+    "subtitle": "Filtere nach Training, Coach oder Tageszeit und buche direkt aus dem Plan.",
+    "filters": {
+      "type": "Trainingsart",
+      "allTypes": "Alle",
+      "trainer": "Coach",
+      "allTrainers": "Alle Coaches",
+      "time": "Tageszeit",
+      "anyTime": "Jederzeit",
+      "morning": "Morgens",
+      "afternoon": "Nachmittags",
+      "evening": "Abends",
+      "reset": "Filter zurücksetzen"
+    },
+    "results": "{count, plural, =0 {Keine passenden Kurse} one {# Kurs diese Woche} other {# Kurse diese Woche}}",
+    "emptyTitle": "Hier ist noch nichts",
+    "emptyText": "Kein Kurs passt zu dieser Kombination. Probiere einen anderen Coach oder eine andere Tageszeit.",
+    "emptyDay": "Keine Kurse",
+    "daysLabel": "Wochentag",
+    "daysShort": { "0": "Mo", "1": "Di", "2": "Mi", "3": "Do", "4": "Fr", "5": "Sa", "6": "So" },
+    "daysLong": {
+      "0": "Montag",
+      "1": "Dienstag",
+      "2": "Mittwoch",
+      "3": "Donnerstag",
+      "4": "Freitag",
+      "5": "Samstag",
+      "6": "Sonntag"
+    },
+    "with": "mit {trainer}",
+    "book": "Buchen",
+    "bookAria": "{className} am {day} um {time} buchen"
+  },
+  "Trainers": {
+    "eyebrow": "Die Coaches",
+    "title": "Sie pushen dich (freundlich)",
+    "subtitle": "Zertifiziert, neugierig und ehrlich an deinem Fortschritt interessiert."
+  },
+  "Pricing": {
+    "eyebrow": "Mitgliedschaft",
+    "title": "Einfache Preise",
+    "subtitle": "Keine Anmeldegebühr, monatlich kündbar. Jährlich zahlen und sparen.",
+    "billingLabel": "Abrechnungszeitraum",
+    "monthly": "Monatlich",
+    "yearly": "Jährlich",
+    "save": "−{percent} %",
+    "perMonth": "/ Monat",
+    "billedYearly": "{total} jährliche Abrechnung",
+    "billedMonthly": "Monatliche Abrechnung, jederzeit kündbar",
+    "regularPrice": "Regulärer Monatspreis:",
+    "popular": "Am beliebtesten",
+    "choose": "Mit Probetraining starten",
+    "chooseAria": "Tarif {plan} mit kostenlosem Probetraining starten",
+    "note": "Alle Preise inkl. MwSt. Demo-Preise eines fiktiven Clubs."
+  },
+  "Quiz": {
+    "eyebrow": "60-Sekunden-Quiz",
+    "title": "Weißt du nicht, wo du anfangen sollst?",
+    "subtitle": "Beantworte vier kurze Fragen und wir finden den Kurs, der am besten zu dir passt.",
+    "progress": "Frage {current} von {total}",
+    "progressLabel": "Quiz-Fortschritt",
+    "done": "Dein Ergebnis",
+    "back": "Zurück",
+    "next": "Weiter",
+    "seeResult": "Ergebnis zeigen",
+    "resultEyebrow": "Dein bester Match",
+    "duration": "Dauer",
+    "minutes": "{count} Minuten",
+    "coaches": "Coaches",
+    "book": "{program} gratis testen",
+    "restart": "Neu starten"
+  },
+  "Testimonials": {
+    "eyebrow": "Stimmen der Mitglieder",
+    "title": "Auf der Fläche gehört",
+    "demoBadge": "Demo-Inhalt",
+    "demoNote": "Diese Bewertungen sind fiktiv und für dieses Konzeptprojekt geschrieben.",
+    "rating": "Bewertet mit {rating} von 5"
+  },
+  "Cta": {
+    "title": "Deine erste Stunde ist gratis",
+    "text": "Slot wählen, Wasser mitbringen, den Rest übernehmen wir.",
+    "button": "Gratis Probetraining",
+    "quizButton": "Zum Quiz"
+  },
+  "Contact": {
+    "eyebrow": "Kontakt",
+    "titleLine1": "Lass uns",
+    "titleLine2": "loslegen",
+    "subtitle": "Fragen zu Kursen, Mitgliedschaft oder deinem ersten Besuch? Schreib uns, ein Coach antwortet innerhalb eines Tages.",
+    "addressLabel": "Studio",
+    "hoursLabel": "Öffnungszeiten",
+    "form": {
+      "label": "Kontaktformular",
+      "firstName": "Vorname",
+      "lastName": "Nachname",
+      "email": "E-Mail",
+      "phone": "Telefon",
+      "optional": "(optional)",
+      "message": "Nachricht",
+      "submit": "Nachricht senden",
+      "submitting": "Wird gesendet…",
+      "success": "Danke! Deine Nachricht ist unterwegs (Demo: Es wurde nichts gesendet).",
+      "errorSummary": "{count, plural, one {Bitte korrigiere # Feld.} other {Bitte korrigiere # Felder.}}",
+      "demoNote": "Demo-Formular: Es werden keine Daten gespeichert oder gesendet.",
+      "errors": {
+        "required": "Dieses Feld ist erforderlich.",
+        "nameShort": "Bitte mindestens 2 Zeichen eingeben.",
+        "emailInvalid": "Bitte gib eine gültige E-Mail ein, z. B. name@beispiel.de.",
+        "phoneInvalid": "Bitte gib eine gültige Telefonnummer ein.",
+        "messageShort": "Bitte schreibe mindestens 10 Zeichen."
+      }
+    }
+  },
+  "Gallery": {
+    "title": "Einblicke in den Club"
+  },
+  "SideTab": {
+    "label": "Gratis Probetraining"
+  },
+  "Footer": {
+    "cta": "Gratis Probetraining",
+    "visitTitle": "Besuch uns",
+    "contactTitle": "Kontakt",
+    "exploreTitle": "Entdecken",
+    "socialLabel": "Soziale Medien",
+    "navLabel": "Footer",
+    "demoTitle": "Konzept-/Demoprojekt.",
+    "demoNotice": "{brand} ist eine fiktive Marke. Coaches, Preise, Kursplan und Bewertungen sind für ein Portfolio-Projekt erfunden.",
+    "credits": "Bildnachweise",
+    "source": "Quellcode",
+    "license": "Lizenz",
+    "copyright": "© {year} {brand} · Konzept-/Demoprojekt"
+  },
+  "Trial": {
+    "title": "Gratis Probetraining buchen",
+    "subtitle": "Erzähl uns kurz von dir und wir halten dir einen Platz frei.",
+    "close": "Dialog schließen",
+    "optional": "(optional)",
+    "fields": {
+      "name": "Vollständiger Name",
+      "email": "E-Mail",
+      "phone": "Telefon",
+      "program": "Kurs",
+      "programPlaceholder": "Kurs auswählen",
+      "date": "Wunschtermin",
+      "consent": "Ich bin einverstanden, dass VOLTA mich wegen meines Probetrainings kontaktiert."
+    },
+    "errors": {
+      "required": "Dieses Feld ist erforderlich.",
+      "nameShort": "Bitte mindestens 2 Zeichen eingeben.",
+      "emailInvalid": "Bitte gib eine gültige E-Mail ein, z. B. name@beispiel.de.",
+      "phoneInvalid": "Bitte gib eine gültige Telefonnummer ein.",
+      "dateInvalid": "Bitte wähle ein gültiges Datum.",
+      "datePast": "Bitte wähle heute oder ein späteres Datum.",
+      "consentRequired": "Bitte bestätige, damit wir dich kontaktieren können."
+    },
+    "errorSummary": "{count, plural, one {Bitte korrigiere # Feld.} other {Bitte korrigiere # Felder.}}",
+    "submit": "Probetraining buchen",
+    "submitting": "Wird gebucht…",
+    "successTitle": "Du bist dabei!",
+    "successText": "Danke, {name}. Dein kostenloser {program}-Kurs ist reserviert. Wir bestätigen per E-Mail (Demo: Es wurde nichts gesendet).",
+    "done": "Fertig",
+    "demoNote": "Demo-Formular: Es werden keine Daten gespeichert oder gesendet."
+  }
+}

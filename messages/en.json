@@ -1,0 +1,237 @@
+{
+  "Meta": {
+    "title": "VOLTA Athletic Club: bold group training in Berlin",
+    "description": "HIIT, strength, boxing, yoga, cycling and mobility classes with certified coaches. Find your program and book a free trial. Concept / demo project."
+  },
+  "Common": {
+    "skipLink": "Skip to main content",
+    "home": "{brand}, back to top",
+    "freeTrial": "Free trial",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "newTab": "(opens in a new tab)"
+  },
+  "Nav": {
+    "label": "Main",
+    "home": "Home",
+    "about": "About",
+    "classes": "Classes",
+    "schedule": "Schedule",
+    "trainers": "Coaches",
+    "pricing": "Plans",
+    "quiz": "Quiz",
+    "contact": "Contact"
+  },
+  "Locale": {
+    "label": "Language",
+    "en": "English",
+    "de": "Deutsch",
+    "uk": "Українська"
+  },
+  "Hero": {
+    "eyebrow": "Athletic club · Berlin Mitte",
+    "titleLine1": "Sweat now.",
+    "titleLine2": "Shine",
+    "titleLine3": "later.",
+    "subtitle": "Six training styles, twelve coaches and one loud, welcoming room. Your first class is on us.",
+    "ctaPrimary": "Book a free trial",
+    "ctaSecondary": "See the schedule"
+  },
+  "About": {
+    "eyebrow": "About the club",
+    "titleLine1": "Built for",
+    "titleLine2": "people who",
+    "titleLine3": "show up",
+    "text1": "VOLTA started in a converted print shop with two racks, one sound system and a simple idea: hard training feels easier when you do it together.",
+    "text2": "Today we run more than forty coached classes a week, from sunrise rides to late-night boxing. Every level is welcome and every session is scaled to you.",
+    "cta": "Explore classes"
+  },
+  "Classes": {
+    "title": "Find your class",
+    "subtitle": "Six formats, one goal: leave stronger than you came in.",
+    "perClass": "drop-in",
+    "duration": "{count} min",
+    "intensity": "Intensity: {level} of 3",
+    "book": "Book",
+    "bookAria": "Book a free trial for {name}"
+  },
+  "Benefits": {
+    "title": "More than a workout: the hour that sets up your whole day",
+    "subtitle": "Here is what members tell us keeps them coming back."
+  },
+  "Schedule": {
+    "eyebrow": "Weekly timetable",
+    "title": "Pick your slot",
+    "subtitle": "Filter by workout, coach or time of day and book straight from the timetable.",
+    "filters": {
+      "type": "Workout type",
+      "allTypes": "All",
+      "trainer": "Coach",
+      "allTrainers": "All coaches",
+      "time": "Time of day",
+      "anyTime": "Any time",
+      "morning": "Morning",
+      "afternoon": "Afternoon",
+      "evening": "Evening",
+      "reset": "Reset filters"
+    },
+    "results": "{count, plural, =0 {No classes match} one {# class this week} other {# classes this week}}",
+    "emptyTitle": "Nothing here yet",
+    "emptyText": "No class matches this combination. Try another coach or time of day.",
+    "emptyDay": "No classes",
+    "daysLabel": "Day of the week",
+    "daysShort": {
+      "0": "Mon",
+      "1": "Tue",
+      "2": "Wed",
+      "3": "Thu",
+      "4": "Fri",
+      "5": "Sat",
+      "6": "Sun"
+    },
+    "daysLong": {
+      "0": "Monday",
+      "1": "Tuesday",
+      "2": "Wednesday",
+      "3": "Thursday",
+      "4": "Friday",
+      "5": "Saturday",
+      "6": "Sunday"
+    },
+    "with": "with {trainer}",
+    "book": "Book",
+    "bookAria": "Book {className} on {day} at {time}"
+  },
+  "Trainers": {
+    "eyebrow": "The coaches",
+    "title": "People who push you (kindly)",
+    "subtitle": "Certified, curious and genuinely invested in your progress."
+  },
+  "Pricing": {
+    "eyebrow": "Membership",
+    "title": "Simple pricing",
+    "subtitle": "No sign-up fee, cancel monthly. Pay yearly and save.",
+    "billingLabel": "Billing period",
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "save": "−{percent}%",
+    "perMonth": "/ month",
+    "billedYearly": "{total} billed yearly",
+    "billedMonthly": "Billed monthly, cancel anytime",
+    "regularPrice": "Regular monthly price:",
+    "popular": "Most popular",
+    "choose": "Start with a free trial",
+    "chooseAria": "Start the {plan} plan with a free trial",
+    "note": "All prices include VAT. Demo prices for a fictional club."
+  },
+  "Quiz": {
+    "eyebrow": "60-second quiz",
+    "title": "Not sure where to start?",
+    "subtitle": "Answer four quick questions and we will match you with the class that fits you best.",
+    "progress": "Question {current} of {total}",
+    "progressLabel": "Quiz progress",
+    "done": "Your result",
+    "back": "Back",
+    "next": "Next",
+    "seeResult": "See my match",
+    "resultEyebrow": "Your best match",
+    "duration": "Duration",
+    "minutes": "{count} minutes",
+    "coaches": "Coached by",
+    "book": "Try {program} for free",
+    "restart": "Start over"
+  },
+  "Testimonials": {
+    "eyebrow": "Member stories",
+    "title": "Heard on the floor",
+    "demoBadge": "Demo content",
+    "demoNote": "These reviews are fictional and written for this concept project.",
+    "rating": "Rated {rating} out of 5"
+  },
+  "Cta": {
+    "title": "Your first class is free",
+    "text": "Pick a slot, bring water and leave the rest to us.",
+    "button": "Book a free trial",
+    "quizButton": "Take the quiz"
+  },
+  "Contact": {
+    "eyebrow": "Get in touch",
+    "titleLine1": "Let's get",
+    "titleLine2": "moving",
+    "subtitle": "Questions about classes, memberships or your first visit? Drop us a line and a coach will reply within a day.",
+    "addressLabel": "Studio",
+    "hoursLabel": "Opening hours",
+    "form": {
+      "label": "Contact form",
+      "firstName": "First name",
+      "lastName": "Last name",
+      "email": "Email",
+      "phone": "Phone",
+      "optional": "(optional)",
+      "message": "Message",
+      "submit": "Send message",
+      "submitting": "Sending…",
+      "success": "Thanks! Your message is on its way (demo: nothing was actually sent).",
+      "errorSummary": "{count, plural, one {Please fix # field.} other {Please fix # fields.}}",
+      "demoNote": "Demo form: no data is stored or sent.",
+      "errors": {
+        "required": "This field is required.",
+        "nameShort": "Please enter at least 2 characters.",
+        "emailInvalid": "Please enter a valid email, e.g. name@example.com.",
+        "phoneInvalid": "Please enter a valid phone number.",
+        "messageShort": "Please write at least 10 characters."
+      }
+    }
+  },
+  "Gallery": {
+    "title": "Inside the club"
+  },
+  "SideTab": {
+    "label": "Book a free trial"
+  },
+  "Footer": {
+    "cta": "Book a free trial",
+    "visitTitle": "Visit us",
+    "contactTitle": "Contact",
+    "exploreTitle": "Explore",
+    "socialLabel": "Social media",
+    "navLabel": "Footer",
+    "demoTitle": "Concept / demo project.",
+    "demoNotice": "{brand} is a fictional brand. Coaches, prices, schedule and reviews are made up for a portfolio piece.",
+    "credits": "Photo credits",
+    "source": "Source code",
+    "license": "License",
+    "copyright": "© {year} {brand} · Concept / demo project"
+  },
+  "Trial": {
+    "title": "Book your free trial",
+    "subtitle": "Tell us a little about you and we will save you a spot.",
+    "close": "Close dialog",
+    "optional": "(optional)",
+    "fields": {
+      "name": "Full name",
+      "email": "Email",
+      "phone": "Phone",
+      "program": "Class",
+      "programPlaceholder": "Choose a class",
+      "date": "Preferred date",
+      "consent": "I agree that VOLTA may contact me about my trial class."
+    },
+    "errors": {
+      "required": "This field is required.",
+      "nameShort": "Please enter at least 2 characters.",
+      "emailInvalid": "Please enter a valid email, e.g. name@example.com.",
+      "phoneInvalid": "Please enter a valid phone number.",
+      "dateInvalid": "Please pick a valid date.",
+      "datePast": "Please pick today or a later date.",
+      "consentRequired": "Please confirm so we can contact you."
+    },
+    "errorSummary": "{count, plural, one {Please fix # field.} other {Please fix # fields.}}",
+    "submit": "Book my trial",
+    "submitting": "Booking…",
+    "successTitle": "You're in!",
+    "successText": "Thanks, {name}. Your free {program} class is reserved. We will confirm by email (demo: nothing was actually sent).",
+    "done": "Done",
+    "demoNote": "Demo form: no data is stored or sent."
+  }
+}
